@@ -1141,7 +1141,7 @@ class SketchOverlay(QtCore.QObject):
     def _view_size(view: Any) -> tuple[float, float]:
         """The 3D view's size in device pixels."""
         region = view.getViewer().getSoRenderManager().getViewportRegion()
-        width, height = region.getViewportSizePixels().getValue()
+        width, height = region.getViewportSizePixels()
         return float(width), float(height)
 
     @classmethod
