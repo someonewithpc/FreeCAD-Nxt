@@ -1262,7 +1262,7 @@ class Section:
                 self.set_editing(False)
                 node.setHandled()
             return
-        x, y = event.getPosition().getValue()
+        x, y = event.getPosition()
         pos = (float(x), float(y))
         if event.isOfType(coin.SoMouseButtonEvent.getClassTypeId()):
             if event.getButton() != coin.SoMouseButtonEvent.BUTTON1:
